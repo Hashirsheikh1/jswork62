@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <div id="out"></div>
+
+  <script>
+    const out = document.getElementById('out');
+    const line = t => { const p = document.createElement('p'); p.textContent = t; out.appendChild(p); };
+
+    const devices = [];
+    devices.push('keyboard');
+    devices.push('mouse');
+    devices.push('printer');
+    devices.push('monitor');
+
+    line('Devices: ' + devices.join(','));
+
+    while (devices.length) {
+      const item = devices.pop();
+      line('Out: ' + item);
+    }
+  </script>
+</body>
+</html>
